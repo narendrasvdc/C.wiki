@@ -32,6 +32,24 @@ Sub Program Section
        Function2()
        ……………
        FunctionN()
+Character Set of C-Language
+Alphabets : A-Z and a-z
+Digits : 0-9
+Special Symbols : ~ ! @ # $ % ^ & ( ) _ - + = | \ { } [ ] : ; “ ‘ 
+		       < > , . ? /
+White Spaces : space , Horizontal tab, Vertical tab, New Line
+                          Form Feed.
+C-Language Keywords(C99)
+auto 		double 		int 		struct
+break 		else 		long 		switch
+case 		enum 		register 		typedef
+char 		extern 		return 		union
+const 		float 		short 		unsigned
+continue 		for 		signed 		void
+default 		goto 		sizeof 		volatile
+do 			if 		static 		while
+_Bool 		_Imaginary 	restrict		_Complex
+inline
 
 
 
